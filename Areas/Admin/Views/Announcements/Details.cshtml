@@ -1,0 +1,8 @@
+@model Announcement
+@{ ViewData["Title"] = Model.Title; }
+<div class="card shadow-sm p-4">
+<h4>@Model.Title</h4>
+<p class="text-muted small">@Model.CreatedAt.ToLocalTime().ToString("f") · @Model.Audience</p>
+<hr/><div>@Html.Raw(Model.Content.Replace("\n", "<br/>"))</div>
+<a asp-action="Index" class="btn btn-outline-secondary mt-3">Back</a>
+</div>

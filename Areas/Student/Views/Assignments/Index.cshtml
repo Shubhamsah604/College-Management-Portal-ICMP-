@@ -1,0 +1,7 @@
+@model List<Assignment>
+@{ ViewData["Title"] = "Assignments"; }
+<h4 class="fw-bold mb-4">My Assignments</h4>
+<div class="list-group">@foreach(var a in Model){
+<a asp-action="Details" asp-route-id="@a.Id" class="list-group-item list-group-item-action d-flex justify-content-between">
+<span><strong>@a.Title</strong><br/><small>@a.Course.Code — Due @a.DueDate.ToLocalTime().ToString("g")</small></span>
+<span class="badge bg-primary">@a.MaxPoints pts</span></a>}</div>

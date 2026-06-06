@@ -1,0 +1,12 @@
+@model LearningMaterialFormViewModel
+@{ ViewData["Title"] = "Edit Material"; }
+<div class="card shadow-sm p-4"><h4 class="mb-4">Edit Learning Material</h4>
+<form asp-action="Edit" method="post" enctype="multipart/form-data">
+<input type="hidden" asp-for="Id" />
+<div class="row g-3">
+<div class="col-md-6"><label asp-for="CourseId">Course</label><select asp-for="CourseId" class="form-select" asp-items="@(new SelectList(Model.Courses,"Id","Title"))"></select></div>
+<div class="col-md-6"><label asp-for="FacultyId">Faculty</label><select asp-for="FacultyId" class="form-select" asp-items="@(new SelectList(Model.FacultyMembers.Select(f => new { f.Id, Name = f.User.FullName }), "Id", "Name"))"></select></div>
+<div class="col-12"><label asp-for="Title"></label><input asp-for="Title" class="form-control" /></div>
+<div class="col-md-4"><label asp-for="File">Replace File</label><input asp-for="File" class="form-control" type="file" />@if(!string.IsNullOrEmpty(Model.FileName)){<small class="text-muted">Current: @Model.FileName</small>}</div>
+<div class="col-md-4"><label asp-for="ExternalUrl"></label><input asp-for="ExternalUrl" class="form-control" /></div>
+</div><button type="submit" class="btn btn-primary mt-4">Save</button></form></div>

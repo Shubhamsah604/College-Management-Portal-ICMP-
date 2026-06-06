@@ -1,0 +1,89 @@
+@model SuperAdminDashboardViewModel
+@{
+    ViewData["Title"] = "Super Admin Dashboard";
+}
+
+<div class="row g-4 mb-4">
+    <div class="col-md-3 col-sm-6">
+        <div class="stat-card"><div class="stat-icon bg-primary-subtle text-primary"><i class="bi bi-people"></i></div><div><div class="stat-value">@Model.TotalStudents</div><div class="stat-label">Students</div></div></div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="stat-card"><div class="stat-icon bg-success-subtle text-success"><i class="bi bi-person-workspace"></i></div><div><div class="stat-value">@Model.TotalFaculty</div><div class="stat-label">Faculty</div></div></div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="stat-card"><div class="stat-icon bg-warning-subtle text-warning"><i class="bi bi-building"></i></div><div><div class="stat-value">@Model.TotalDepartments</div><div class="stat-label">Departments</div></div></div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="stat-card"><div class="stat-icon bg-info-subtle text-info"><i class="bi bi-journal-bookmark"></i></div><div><div class="stat-value">@Model.TotalCourses</div><div class="stat-label">Courses</div></div></div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="stat-card border-warning"><div class="stat-value text-warning">@Model.PendingAdmissions</div><div class="stat-label">Pending Admissions</div></div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card border-success"><div class="stat-value text-success">@Model.ApprovedAdmissions</div><div class="stat-label">Approved Admissions</div></div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card border-primary"><div class="stat-value text-primary">@Model.TotalUsers</div><div class="stat-label">Total Users</div></div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-white fw-semibold">Admissions by Status</div>
+            <div class="card-body"><canvas id="admissionsChart" height="220"></canvas></div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-white fw-semibold">Enrollments by Department</div>
+            <div class="card-body"><canvas id="enrollmentsChart" height="220"></canvas></div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mt-1">
+    <div class="col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white fw-semibold">Recent Activity</div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead><tr><th>Action</th><th>Details</th><th>Date</th></tr></thead>
+                        <tbody>
+                        @foreach (var log in Model.RecentActivities)
+                        {
+                            <tr><td>@log.Action</td><td class="text-muted small">@log.Details</td><td class="small">@log.CreatedAt.ToLocalTime().ToString("g")</td></tr>
+                        }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white fw-semibold">Announcements</div>
+            <div class="list-group list-group-flush">
+                @foreach (var a in Model.RecentAnnouncements)
+                {
+                    <div class="list-group-item"><strong>@a.Title</strong><br/><small class="text-muted">@a.CreatedAt.ToLocalTime().ToString("g")</small></div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+const admLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.AdmissionsByStatus.Keys));
+const admData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.AdmissionsByStatus.Values));
+const enrLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.EnrollmentsByDepartment.Keys));
+const enrData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.EnrollmentsByDepartment.Values));
+new Chart(document.getElementById('admissionsChart'), { type: 'doughnut', data: { labels: admLabels, datasets: [{ data: admData, backgroundColor: ['#1e3a5f','#c9a227','#28a745','#dc3545','#17a2b8','#6c757d','#fd7e14'] }] }, options: { responsive: true, plugins: { legend: { position: 'bottom' } } } });
+new Chart(document.getElementById('enrollmentsChart'), { type: 'bar', data: { labels: enrLabels, datasets: [{ label: 'Enrollments', data: enrData, backgroundColor: '#1e3a5f' }] }, options: { responsive: true, plugins: { legend: { display: false } } } });
+</script>
+}

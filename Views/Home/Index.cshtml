@@ -1,0 +1,224 @@
+﻿@model HomePageViewModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero-section">
+    <div class="container position-relative">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <h1>Shape Your Future at <span class="text-warning">ISMT College</span></h1>
+                <p class="lead mt-3">Institute of Science, Management & Technology — where academic excellence meets real-world innovation. Join a community dedicated to your success.</p>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a asp-controller="Admissions" asp-action="Apply" class="btn btn-gold btn-lg">
+                        <i class="bi bi-pencil-square me-2"></i>Apply Now
+                    </a>
+                    <a asp-controller="Courses" asp-action="Index" class="btn btn-outline-gold btn-lg">
+                        <i class="bi bi-book me-2"></i>Explore Programs
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-5 d-none d-lg-block text-center">
+                <i class="bi bi-mortarboard-fill" style="font-size: 12rem; opacity: 0.15;"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center">
+            <h2 class="section-title">Featured Programs</h2>
+            <p class="section-subtitle">Discover our most popular academic programs designed for tomorrow's leaders</p>
+        </div>
+        <div class="row g-4">
+            @if (Model.FeaturedPrograms.Any())
+            {
+                @foreach (var course in Model.FeaturedPrograms)
+                {
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card card-ismt">
+                            <div class="card-body">
+                                <span class="badge badge-gold mb-2">@course.Department?.Name</span>
+                                <h5 class="card-title">@course.Title</h5>
+                                <p class="text-muted small mb-2"><i class="bi bi-tag me-1"></i>@course.Code &middot; @course.Credits credits</p>
+                                <p class="card-text text-muted">@(course.Description?.Length > 120 ? course.Description[..120] + "…" : course.Description)</p>
+                                <a asp-controller="Courses" asp-action="Details" asp-route-id="@course.Id" class="btn btn-sm btn-navy">
+                                    Learn More <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center text-muted">
+                    <p>Featured programs will be announced soon.</p>
+                </div>
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a asp-controller="Courses" asp-action="Index" class="btn btn-outline-dark">View All Courses</a>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding bg-light-custom">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <h2 class="section-title"><i class="bi bi-megaphone me-2"></i>Announcements</h2>
+                <p class="section-subtitle">Latest updates from the college</p>
+                @if (Model.Announcements.Any())
+                {
+                    <div class="list-group">
+                        @foreach (var announcement in Model.Announcements)
+                        {
+                            <div class="list-group-item @(announcement.IsPinned ? "announcement-pinned" : "") mb-2 border-0 rounded shadow-sm">
+                                <div class="d-flex w-100 justify-content-between align-items-start">
+                                    <h6 class="mb-1 fw-semibold">
+                                        @if (announcement.IsPinned)
+                                        {
+                                            <i class="bi bi-pin-angle-fill text-warning me-1"></i>
+                                        }
+                                        @announcement.Title
+                                    </h6>
+                                    <small class="text-muted">@announcement.CreatedAt.ToString("MMM dd, yyyy")</small>
+                                </div>
+                                <p class="mb-0 text-muted small">@(announcement.Content.Length > 150 ? announcement.Content[..150] + "…" : announcement.Content)</p>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted">No announcements at this time.</p>
+                }
+            </div>
+            <div class="col-lg-6">
+                <h2 class="section-title"><i class="bi bi-calendar-event me-2"></i>Upcoming Events</h2>
+                <p class="section-subtitle">Don't miss what's happening on campus</p>
+                @if (Model.UpcomingEvents.Any())
+                {
+                    @foreach (var evt in Model.UpcomingEvents)
+                    {
+                        <div class="card card-ismt mb-3">
+                            <div class="card-body d-flex gap-3">
+                                <div class="text-center flex-shrink-0" style="min-width: 60px;">
+                                    <div class="bg-primary text-white rounded p-2" style="background: var(--ismt-navy) !important;">
+                                        <div class="fw-bold">@evt.EventDate?.ToString("dd")</div>
+                                        <div class="small">@evt.EventDate?.ToString("MMM")</div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1 fw-semibold">@evt.Title</h6>
+                                    @if (!string.IsNullOrEmpty(evt.Location))
+                                    {
+                                        <p class="text-muted small mb-1"><i class="bi bi-geo-alt me-1"></i>@evt.Location</p>
+                                    }
+                                    <a asp-controller="News" asp-action="Details" asp-route-id="@evt.Id" class="small">View details <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p class="text-muted">No upcoming events scheduled.</p>
+                }
+                <a asp-controller="News" asp-action="Index" asp-route-type="Event" class="btn btn-sm btn-navy mt-2">All Events</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center">
+            <h2 class="section-title">ISMT at a Glance</h2>
+            <p class="section-subtitle">Numbers that reflect our commitment to excellence</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="stat-card">
+                    <i class="bi bi-people"></i>
+                    <div class="stat-number">@Model.TotalStudents.ToString("N0")</div>
+                    <div class="stat-label">Students</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-card">
+                    <i class="bi bi-person-workspace"></i>
+                    <div class="stat-number">@Model.TotalFaculty.ToString("N0")</div>
+                    <div class="stat-label">Faculty Members</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-card">
+                    <i class="bi bi-book"></i>
+                    <div class="stat-number">@Model.TotalCourses.ToString("N0")</div>
+                    <div class="stat-label">Courses</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-card">
+                    <i class="bi bi-building"></i>
+                    <div class="stat-number">@Model.TotalDepartments.ToString("N0")</div>
+                    <div class="stat-label">Departments</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@if (Model.Testimonials.Any())
+{
+    <section class="section-padding bg-light-custom">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">What Our Community Says</h2>
+                <p class="section-subtitle">Hear from students and alumni about their ISMT experience</p>
+            </div>
+            <div class="row g-4">
+                @foreach (var testimonial in Model.Testimonials)
+                {
+                    <div class="col-md-6 col-lg-4">
+                        <div class="testimonial-card">
+                            <div class="stars mb-2">
+                                @for (int i = 0; i < testimonial.Rating; i++)
+                                {
+                                    <i class="bi bi-star-fill"></i>
+                                }
+                            </div>
+                            <p class="mb-3">"@testimonial.Content"</p>
+                            <div class="author">@testimonial.AuthorName</div>
+                            @if (!string.IsNullOrEmpty(testimonial.AuthorTitle))
+                            {
+                                <div class="text-muted small">@testimonial.AuthorTitle</div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}
+
+<section class="cta-section text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-3">Ready to Begin Your Journey?</h2>
+        <p class="lead mb-4 opacity-75">Applications are now open for the upcoming academic year. Take the first step toward your future today.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a asp-controller="Admissions" asp-action="Apply" class="btn btn-gold btn-lg">
+                <i class="bi bi-pencil-square me-2"></i>Start Application
+            </a>
+            <a asp-controller="Admissions" asp-action="Track" class="btn btn-outline-gold btn-lg">
+                <i class="bi bi-search me-2"></i>Track Application
+            </a>
+            <a asp-controller="Contact" asp-action="Index" class="btn btn-outline-light btn-lg">
+                <i class="bi bi-envelope me-2"></i>Contact Admissions
+            </a>
+        </div>
+    </div>
+</section>

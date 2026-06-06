@@ -1,0 +1,12 @@
+@model Course
+@{ ViewData["Title"] = "Edit Course"; var depts = ViewBag.Departments as IEnumerable<SelectListItem>; var faculty = ViewBag.Faculty as IEnumerable<SelectListItem>; }
+<div class="card shadow-sm p-4"><h4 class="mb-4">Edit Course</h4><form asp-action="Edit" method="post">
+<input type="hidden" asp-for="Id" />
+<div class="row g-3">
+<div class="col-md-3"><label asp-for="Code"></label><input asp-for="Code" class="form-control" /></div>
+<div class="col-md-9"><label asp-for="Title"></label><input asp-for="Title" class="form-control" /></div>
+<div class="col-md-3"><label asp-for="DepartmentId">Department</label><select asp-for="DepartmentId" class="form-select" asp-items="depts"></select></div>
+<div class="col-md-3"><label asp-for="FacultyId">Faculty</label><select asp-for="FacultyId" class="form-select" asp-items="faculty"><option value="">Unassigned</option></select></div>
+<div class="col-md-3"><div class="form-check mt-4"><input asp-for="IsActive" class="form-check-input" /><label asp-for="IsActive"></label></div></div>
+<div class="col-md-3"><div class="form-check mt-4"><input asp-for="IsFeatured" class="form-check-input" /><label asp-for="IsFeatured"></label></div></div>
+</div><button type="submit" class="btn btn-primary mt-4">Save</button></form></div>

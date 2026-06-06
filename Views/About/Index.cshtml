@@ -1,0 +1,132 @@
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">About</li>
+            </ol>
+        </nav>
+        <h1>About ISMT College</h1>
+        <p class="lead mb-0 opacity-75">Institute of Science, Management & Technology</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h2 class="section-title">Our Story</h2>
+                <p>Founded with a vision to bridge the gap between academic theory and industry practice, ISMT College has grown into one of Nepal's premier institutions for higher education in science, management, and technology.</p>
+                <p>For over two decades, we have nurtured thousands of graduates who now lead in corporations, startups, research institutions, and public service across the nation and beyond. Our commitment to quality education, ethical leadership, and community engagement remains unwavering.</p>
+                <p>At ISMT, we believe that education is not merely about acquiring knowledge — it is about developing critical thinking, creativity, and the courage to make a difference in the world.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="card card-ismt">
+                    <div class="card-body p-4">
+                        <div class="row g-3 text-center">
+                            <div class="col-6">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-award fs-2 text-warning"></i>
+                                    <h5 class="mt-2 mb-0">Accredited</h5>
+                                    <small class="text-muted">Nationally recognized programs</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-globe fs-2 text-warning"></i>
+                                    <h5 class="mt-2 mb-0">Global</h5>
+                                    <small class="text-muted">International partnerships</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-lightbulb fs-2 text-warning"></i>
+                                    <h5 class="mt-2 mb-0">Innovative</h5>
+                                    <small class="text-muted">Modern curriculum & labs</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-heart fs-2 text-warning"></i>
+                                    <h5 class="mt-2 mb-0">Inclusive</h5>
+                                    <small class="text-muted">Diverse, supportive community</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding bg-light-custom">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Our Mission & Vision</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card card-ismt h-100">
+                    <div class="card-header"><i class="bi bi-bullseye me-2"></i>Mission</div>
+                    <div class="card-body">
+                        <p class="mb-0">To provide accessible, high-quality education that equips students with the knowledge, skills, and ethical foundation needed to excel in their chosen fields and contribute meaningfully to society.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card card-ismt h-100">
+                    <div class="card-header"><i class="bi bi-eye me-2"></i>Vision</div>
+                    <div class="card-body">
+                        <p class="mb-0">To be a leading center of academic excellence and innovation in South Asia, recognized for producing graduates who drive positive change in science, management, and technology.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Core Values</h2>
+            <p class="section-subtitle">The principles that guide everything we do</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="text-center p-4">
+                    <i class="bi bi-mortarboard fs-1 text-warning mb-3 d-block"></i>
+                    <h5>Academic Excellence</h5>
+                    <p class="text-muted">Rigorous standards, expert faculty, and a culture of continuous learning.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="text-center p-4">
+                    <i class="bi bi-shield-check fs-1 text-warning mb-3 d-block"></i>
+                    <h5>Integrity</h5>
+                    <p class="text-muted">Honesty, transparency, and ethical conduct in all academic and professional endeavors.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="text-center p-4">
+                    <i class="bi bi-people fs-1 text-warning mb-3 d-block"></i>
+                    <h5>Community</h5>
+                    <p class="text-muted">A supportive environment where every student is valued and empowered to succeed.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section text-center">
+    <div class="container">
+        <h3 class="fw-bold mb-3">Explore Our Academic Offerings</h3>
+        <p class="mb-4 opacity-75">Discover departments, courses, and programs tailored to your ambitions.</p>
+        <a asp-controller="Departments" asp-action="Index" class="btn btn-gold me-2">View Departments</a>
+        <a asp-controller="Admissions" asp-action="Index" class="btn btn-outline-gold">Admissions Info</a>
+    </div>
+</section>

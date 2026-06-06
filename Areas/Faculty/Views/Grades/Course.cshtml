@@ -1,0 +1,10 @@
+@model Course
+@{ ViewData["Title"] = "Grades — " + Model.Title; var grades = ViewBag.Grades as List<Grade> ?? new(); }
+<h4 class="fw-bold mb-4">@Model.Code — @Model.Title</h4>
+<table class="table table-hover"><thead><tr><th>Student</th><th>Grade Type</th><th>Score</th><th>Letter</th><th></th></tr></thead><tbody>
+@foreach(var e in Model.Enrollments.Where(x=>x.IsActive)){
+var g = grades.FirstOrDefault(x=>x.StudentId==e.StudentId);
+<tr><td>@e.Student.User.FullName</td>
+<td>@(g?.GradeType ?? "—")</td><td>@(g?.Score.ToString() ?? "—")</td><td>@(g?.LetterGrade ?? "—")</td>
+<td><a asp-action="Enter" asp-route-courseId="@Model.Id" asp-route-studentId="@e.StudentId" class="btn btn-sm btn-outline-primary">@(g==null?"Enter":"Edit")</a></td></tr>}
+</tbody></table>

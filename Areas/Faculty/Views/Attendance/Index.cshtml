@@ -1,0 +1,5 @@
+@model List<Course>
+@{ ViewData["Title"] = "Attendance"; }
+<h4 class="fw-bold mb-4">Mark Attendance</h4>
+<div class="list-group">@foreach(var c in Model){
+<a asp-action="Mark" asp-route-courseId="@c.Id" class="list-group-item list-group-item-action">@c.Code — @c.Title</a>}</div>

@@ -1,0 +1,16 @@
+@model Faculty
+@{ ViewData["Title"] = "Faculty Profile"; }
+<h4 class="fw-bold mb-4">@Model.User.FullName — Academic Profile</h4>
+<div class="card shadow-sm p-4 mb-4">
+<div class="row"><div class="col-md-6">
+<p><strong>Qualification:</strong> @(Model.Qualification ?? "—")</p>
+<p><strong>Specialization:</strong> @(Model.Specialization ?? "—")</p>
+<p><strong>Office:</strong> @(Model.OfficeLocation ?? "—")</p>
+</div><div class="col-md-6">
+<p><strong>Join Date:</strong> @(Model.JoinDate?.ToString("d") ?? "—")</p>
+<p><strong>Phone:</strong> @(Model.OfficePhone ?? "—")</p>
+</div></div></div>
+<div class="row g-4">
+<div class="col-md-6"><div class="card shadow-sm"><div class="card-header">Courses</div><ul class="list-group list-group-flush">@foreach(var c in Model.AssignedCourses){<li class="list-group-item">@c.Code — @c.Title</li>}</ul></div></div>
+<div class="col-md-6"><div class="card shadow-sm"><div class="card-header">Assignments Created</div><ul class="list-group list-group-flush">@foreach(var a in Model.CreatedAssignments.Take(10)){<li class="list-group-item">@a.Title</li>}</ul></div></div>
+</div>

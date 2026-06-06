@@ -1,0 +1,91 @@
+@model Admission
+@using ISMTCollegePortal.Models.Enums
+@{
+    ViewData["Title"] = "Application Confirmation";
+    var statusClass = Model.Status.ToString().ToLower();
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index">Admissions</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Confirmation</li>
+            </ol>
+        </nav>
+        <h1>Application Submitted</h1>
+        <p class="lead mb-0 opacity-75">Thank you for applying to ISMT College</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card card-ismt border-success">
+                    <div class="card-body p-4 p-md-5 text-center">
+                        <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+                        <h2 class="mt-3 mb-2">Application Received!</h2>
+                        <p class="text-muted mb-4">Your application has been successfully submitted. Please save your application number for future reference.</p>
+
+                        <div class="bg-light rounded p-4 mb-4">
+                            <p class="text-muted small mb-1">Application Number</p>
+                            <h3 class="text-primary mb-0" style="color: var(--ismt-navy) !important; font-family: monospace; letter-spacing: 2px;">@Model.ApplicationNumber</h3>
+                        </div>
+
+                        <span class="badge badge-status-@statusClass fs-6 mb-4">@Model.Status</span>
+
+                        <div class="text-start mt-4">
+                            <h5 class="section-title">Application Summary</h5>
+                            <dl class="row">
+                                <dt class="col-sm-4 text-muted">Applicant</dt>
+                                <dd class="col-sm-8">@Model.FullName</dd>
+
+                                <dt class="col-sm-4 text-muted">Email</dt>
+                                <dd class="col-sm-8">@Model.Email</dd>
+
+                                <dt class="col-sm-4 text-muted">Department</dt>
+                                <dd class="col-sm-8">@Model.Department?.Name</dd>
+
+                                <dt class="col-sm-4 text-muted">Program</dt>
+                                <dd class="col-sm-8">@Model.Program</dd>
+
+                                <dt class="col-sm-4 text-muted">Submitted</dt>
+                                <dd class="col-sm-8">@Model.SubmittedAt.ToString("MMMM dd, yyyy 'at' h:mm tt")</dd>
+                            </dl>
+
+                            @if (Model.Documents.Any())
+                            {
+                                <h5 class="section-title mt-4">Uploaded Documents</h5>
+                                <ul class="list-group">
+                                    @foreach (var doc in Model.Documents)
+                                    {
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span><i class="bi bi-file-earmark me-2"></i>@doc.DocumentType — @doc.FileName</span>
+                                            <span class="badge bg-success">Uploaded</span>
+                                        </li>
+                                    }
+                                </ul>
+                            }
+                        </div>
+
+                        <div class="alert alert-info mt-4 text-start">
+                            <i class="bi bi-info-circle me-2"></i>
+                            A confirmation email has been sent to <strong>@Model.Email</strong>. You can track your application status at any time.
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                            <a asp-action="Track" class="btn btn-navy">
+                                <i class="bi bi-search me-2"></i>Track Application
+                            </a>
+                            <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">
+                                <i class="bi bi-house me-2"></i>Back to Home
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

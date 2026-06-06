@@ -1,0 +1,4 @@
+@model Course
+@{ ViewData["Title"] = "Delete Course"; }
+<p>Delete <strong>@Model.Code — @Model.Title</strong>?</p>
+<form asp-action="DeleteConfirmed" method="post"><input type="hidden" asp-for="Id" /><button class="btn btn-danger">Delete</button></form>

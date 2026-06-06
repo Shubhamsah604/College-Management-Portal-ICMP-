@@ -1,0 +1,10 @@
+@model StudentFormViewModel
+@{ ViewData["Title"] = "Create Student"; }
+<h4 class="fw-bold mb-4">Create Student</h4>
+<div class="card shadow-sm"><div class="card-body">
+<form asp-action="Create" method="post">
+    <partial name="_Form" model="Model" />
+    <div class="mt-4"><button type="submit" class="btn btn-primary">Create</button><a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancel</a></div>
+</form>
+</div></div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

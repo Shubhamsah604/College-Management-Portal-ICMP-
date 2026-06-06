@@ -1,0 +1,18 @@
+@model ReportsViewModel
+@{ ViewData["Title"] = "System Reports"; }
+<h4 class="fw-bold mb-4">Analytics & Reports</h4>
+<div class="row g-4 mb-4">
+    <div class="col-md-4"><div class="stat-card"><div class="stat-value">@Model.TotalAdmissions</div><div class="stat-label">Total Admissions</div></div></div>
+    <div class="col-md-4"><div class="stat-card"><div class="stat-value">@Model.TotalEnrollments</div><div class="stat-label">Total Enrollments</div></div></div>
+    <div class="col-md-4"><div class="stat-card"><div class="stat-value">@Model.ActiveEnrollments</div><div class="stat-label">Active Enrollments</div></div></div>
+</div>
+<div class="row g-4">
+    <div class="col-lg-6"><div class="card shadow-sm p-3"><h6>Admissions by Status</h6><canvas id="repAdm" height="200"></canvas></div></div>
+    <div class="col-lg-6"><div class="card shadow-sm p-3"><h6>Enrollments by Department</h6><canvas id="repEnr" height="200"></canvas></div></div>
+</div>
+@section Scripts {
+<script>
+new Chart(document.getElementById('repAdm'), { type: 'pie', data: { labels: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.AdmissionsByStatus.Keys)), datasets: [{ data: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.AdmissionsByStatus.Values)), backgroundColor: ['#1e3a5f','#c9a227','#28a745','#dc3545','#17a2b8'] }] } });
+new Chart(document.getElementById('repEnr'), { type: 'bar', data: { labels: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.EnrollmentsByDepartment.Keys)), datasets: [{ data: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.EnrollmentsByDepartment.Values)), backgroundColor: '#1e3a5f' }] }, options: { plugins: { legend: { display: false } } } });
+</script>
+}

@@ -1,0 +1,6 @@
+@model Assignment
+@{ ViewData["Title"] = "Submissions"; }
+<h4 class="fw-bold mb-4">@Model.Title — Submissions</h4>
+<table class="table table-hover"><thead><tr><th>Student</th><th>Submitted</th><th>Score</th><th></th></tr></thead><tbody>
+@foreach(var s in Model.Submissions){<tr><td>@s.Student.User.FullName</td><td>@s.SubmittedAt.ToLocalTime().ToString("g")</td><td>@(s.Score?.ToString() ?? "—")</td>
+<td><a asp-action="Grade" asp-route-submissionId="@s.Id" class="btn btn-sm btn-outline-primary">Grade</a></td></tr>}</tbody></table>

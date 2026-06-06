@@ -1,0 +1,14 @@
+@model EnrollmentFormViewModel
+@{ ViewData["Title"] = "Create Enrollment"; }
+<div class="card shadow-sm p-4"><h4 class="mb-4">Enroll Student in Course</h4>
+<form asp-action="Create" method="post">
+<div class="row g-3">
+<div class="col-md-4"><label asp-for="StudentId">Student</label><select asp-for="StudentId" class="form-select" asp-items="@(new SelectList(Model.Students.Select(s => new { s.Id, Name = s.User.FullName + " (" + s.StudentId + ")" }), "Id", "Name"))"><option value="">Select student...</option></select></div>
+<div class="col-md-4"><label asp-for="CourseId">Course</label><select asp-for="CourseId" class="form-select" asp-items="@(new SelectList(Model.Courses.Select(c => new { c.Id, Name = c.Code + " — " + c.Title }), "Id", "Name"))"><option value="">Select course...</option></select></div>
+<div class="col-md-4"><label asp-for="SemesterId">Semester</label><select asp-for="SemesterId" class="form-select" asp-items="@(new SelectList(Model.Semesters,"Id","Name"))"><option value="">Select semester...</option></select></div>
+</div>
+<div asp-validation-summary="ModelOnly" class="text-danger mt-2"></div>
+<button type="submit" class="btn btn-primary mt-4">Enroll</button>
+<a asp-action="Index" class="btn btn-outline-secondary mt-4 ms-2">Cancel</a>
+</form></div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

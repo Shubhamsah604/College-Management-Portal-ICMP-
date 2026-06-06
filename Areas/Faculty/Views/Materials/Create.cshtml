@@ -1,0 +1,9 @@
+@model FacultyMaterialFormViewModel
+@{ ViewData["Title"] = "Upload Material"; }
+<div class="card shadow-sm p-4"><form asp-action="Create" method="post" enctype="multipart/form-data">
+<div class="mb-3"><label asp-for="CourseId">Course</label><select asp-for="CourseId" class="form-select" asp-items="@(new SelectList(Model.Courses,"Id","Title"))"></select></div>
+<div class="mb-3"><label asp-for="Title"></label><input asp-for="Title" class="form-control" /></div>
+<div class="mb-3"><label asp-for="Description"></label><textarea asp-for="Description" class="form-control" rows="2"></textarea></div>
+<div class="mb-3"><label asp-for="MaterialType"></label><select asp-for="MaterialType" class="form-select"><option>Document</option><option>Video</option><option>Slides</option></select></div>
+<div class="mb-3"><label asp-for="File"></label><input asp-for="File" class="form-control" type="file" /></div>
+<button type="submit" class="btn btn-primary">Upload</button></form></div>

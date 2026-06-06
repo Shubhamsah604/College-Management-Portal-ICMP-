@@ -1,0 +1,29 @@
+@model List<UserWithRolesViewModel>
+@{ ViewData["Title"] = "User Management"; }
+<h4 class="fw-bold mb-4">User Management</h4>
+<div class="card shadow-sm">
+    <div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead><tr><th>Name</th><th>Email</th><th>Roles</th><th>Status</th><th>Last Login</th><th></th></tr></thead>
+            <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.User.FullName</td>
+                    <td>@item.User.Email</td>
+                    <td>@string.Join(", ", item.Roles)</td>
+                    <td><span class="badge bg-@(item.User.IsActive ? "success" : "secondary")">@(item.User.IsActive ? "Active" : "Inactive")</span></td>
+                    <td class="small">@(item.User.LastLoginAt?.ToLocalTime().ToString("g") ?? "Never")</td>
+                    <td>
+                        <form asp-action="ToggleActive" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@item.User.Id" />
+                            <button type="submit" class="btn btn-sm btn-outline-@(item.User.IsActive ? "danger" : "success")">@(item.User.IsActive ? "Deactivate" : "Activate")</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+</div>

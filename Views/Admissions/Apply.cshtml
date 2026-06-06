@@ -1,0 +1,140 @@
+@model AdmissionApplicationViewModel
+@{
+    ViewData["Title"] = "Apply for Admission";
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index">Admissions</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Apply</li>
+            </ol>
+        </nav>
+        <h1>Online Application</h1>
+        <p class="lead mb-0 opacity-75">Complete all sections and upload required documents</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card card-ismt">
+                    <div class="card-body p-4 p-md-5">
+                        <form asp-action="Apply" method="post" enctype="multipart/form-data">
+                            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                            <h4 class="form-section-title">Personal Information</h4>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label asp-for="FirstName" class="form-label"></label>
+                                    <input asp-for="FirstName" class="form-control" />
+                                    <span asp-validation-for="FirstName" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="LastName" class="form-label"></label>
+                                    <input asp-for="LastName" class="form-control" />
+                                    <span asp-validation-for="LastName" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Email" class="form-label"></label>
+                                    <input asp-for="Email" class="form-control" type="email" />
+                                    <span asp-validation-for="Email" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Phone" class="form-label"></label>
+                                    <input asp-for="Phone" class="form-control" />
+                                    <span asp-validation-for="Phone" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="DateOfBirth" class="form-label"></label>
+                                    <input asp-for="DateOfBirth" class="form-control" type="date" />
+                                    <span asp-validation-for="DateOfBirth" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="Gender" class="form-label"></label>
+                                    <select asp-for="Gender" class="form-select">
+                                        <option value="">Select...</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Other">Other</option>
+                                        <option value="Prefer not to say">Prefer not to say</option>
+                                    </select>
+                                    <span asp-validation-for="Gender" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-12">
+                                    <label asp-for="Address" class="form-label"></label>
+                                    <textarea asp-for="Address" class="form-control" rows="2"></textarea>
+                                    <span asp-validation-for="Address" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <h4 class="form-section-title">Academic Information</h4>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label asp-for="DepartmentId" class="form-label">Department</label>
+                                    <select asp-for="DepartmentId" class="form-select" asp-items="@(new SelectList(Model.Departments, "Id", "Name"))">
+                                        <option value="">Select department...</option>
+                                    </select>
+                                    <span asp-validation-for="DepartmentId" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Program" class="form-label"></label>
+                                    <input asp-for="Program" class="form-control" placeholder="e.g., BSc Computer Science" />
+                                    <span asp-validation-for="Program" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-12">
+                                    <label asp-for="PreviousEducation" class="form-label"></label>
+                                    <textarea asp-for="PreviousEducation" class="form-control" rows="3" placeholder="List your previous schools, degrees, and graduation years"></textarea>
+                                    <span asp-validation-for="PreviousEducation" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <h4 class="form-section-title">Required Documents</h4>
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-4">
+                                    <label asp-for="Transcript" class="form-label">Academic Transcript</label>
+                                    <input asp-for="Transcript" class="form-control" type="file" accept=".pdf,.jpg,.jpeg,.png" />
+                                    <div class="form-text">PDF or image, max 5MB</div>
+                                    <span asp-validation-for="Transcript" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="IdDocument" class="form-label">ID Document</label>
+                                    <input asp-for="IdDocument" class="form-control" type="file" accept=".pdf,.jpg,.jpeg,.png" />
+                                    <div class="form-text">Citizenship, passport, or license</div>
+                                    <span asp-validation-for="IdDocument" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="Photo" class="form-label">Photograph</label>
+                                    <input asp-for="Photo" class="form-control" type="file" accept=".jpg,.jpeg,.png" />
+                                    <div class="form-text">Passport-size photo</div>
+                                    <span asp-validation-for="Photo" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="agreeTerms" required />
+                                <label class="form-check-label" for="agreeTerms">
+                                    I certify that all information provided is accurate and complete.
+                                </label>
+                            </div>
+
+                            <div class="d-flex gap-3">
+                                <button type="submit" class="btn btn-gold btn-lg">
+                                    <i class="bi bi-send me-2"></i>Submit Application
+                                </button>
+                                <a asp-action="Index" class="btn btn-outline-secondary btn-lg">Cancel</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

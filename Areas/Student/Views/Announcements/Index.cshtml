@@ -1,0 +1,7 @@
+@model List<Announcement>
+@{ ViewData["Title"] = "Announcements"; }
+<h4 class="fw-bold mb-4">Announcements</h4>
+<div class="list-group">@foreach(var a in Model){
+<a asp-action="Details" asp-route-id="@a.Id" class="list-group-item list-group-item-action">
+<div class="d-flex justify-content-between"><strong>@a.Title</strong>@if(a.IsPinned){<i class="bi bi-pin-angle-fill text-warning"></i>}</div>
+<small class="text-muted">@a.CreatedAt.ToLocalTime().ToString("g")</small></a>}</div>

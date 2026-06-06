@@ -1,0 +1,14 @@
+@model PagedResult<Admission>
+@{ ViewData["Title"] = "Admissions"; }
+<h4 class="fw-bold mb-4">Admission Applications</h4>
+<div class="card shadow-sm mb-4"><div class="card-body">
+<form method="get" class="row g-3">
+    <div class="col-md-5"><input type="text" name="search" value="@Model.SearchTerm" class="form-control" placeholder="Search..." /></div>
+    <div class="col-md-4"><select name="status" class="form-select" asp-items="Html.GetEnumSelectList<AdmissionStatus>()"><option value="">All Statuses</option></select></div>
+    <div class="col-md-2"><button class="btn btn-outline-primary w-100">Filter</button></div>
+</form></div></div>
+<div class="card shadow-sm"><table class="table table-hover mb-0"><thead><tr><th>App #</th><th>Name</th><th>Department</th><th>Status</th><th>Submitted</th><th></th></tr></thead><tbody>
+@foreach(var a in Model.Items){<tr><td>@a.ApplicationNumber</td><td>@a.FullName</td><td>@a.Department.Name</td><td><span class="badge bg-secondary">@a.Status</span></td><td>@a.SubmittedAt.ToLocalTime().ToString("g")</td>
+<td><a asp-action="Details" asp-route-id="@a.Id" class="btn btn-sm btn-outline-primary">Review</a></td></tr>}
+</tbody></table></div>
+<partial name="_Pagination" model="Model" />

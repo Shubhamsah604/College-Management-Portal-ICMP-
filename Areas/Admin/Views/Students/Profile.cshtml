@@ -1,0 +1,7 @@
+@model Student
+@{ ViewData["Title"] = "Student Profile"; }
+<h4 class="fw-bold mb-4">@Model.User.FullName — Academic Profile</h4>
+<div class="card shadow-sm mb-4 p-4">
+    <div class="row"><div class="col-md-6"><p><strong>Student ID:</strong> @Model.StudentId</p><p><strong>Semester:</strong> @Model.CurrentSemester</p><p><strong>Enrollment Year:</strong> @Model.EnrollmentYear</p></div>
+    <div class="col-md-6"><p><strong>DOB:</strong> @(Model.DateOfBirth?.ToString("d") ?? "—")</p><p><strong>Gender:</strong> @(Model.Gender ?? "—")</p><p><strong>Address:</strong> @(Model.Address ?? "—")</p></div></div>
+</div>

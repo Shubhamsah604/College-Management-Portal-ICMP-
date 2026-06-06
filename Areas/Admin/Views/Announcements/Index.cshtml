@@ -1,0 +1,12 @@
+@model PagedResult<Announcement>
+@{ ViewData["Title"] = "Announcements"; }
+<div class="d-flex justify-content-between mb-4"><h4 class="fw-bold mb-0">Announcements</h4><a asp-action="Create" class="btn btn-primary"><i class="bi bi-plus-lg"></i> New Announcement</a></div>
+<div class="card shadow-sm"><table class="table table-hover mb-0"><thead><tr><th>Title</th><th>Audience</th><th>Published</th><th>Pinned</th><th>Date</th><th></th></tr></thead><tbody>
+@foreach(var a in Model.Items){<tr>
+<td>@a.Title @if(a.IsPinned){<i class="bi bi-pin-angle-fill text-warning"></i>}</td>
+<td><span class="badge bg-secondary">@a.Audience</span></td>
+<td>@(a.IsPublished ? "Yes" : "No")</td><td>@(a.IsPinned ? "Yes" : "No")</td>
+<td class="small">@a.CreatedAt.ToLocalTime().ToString("g")</td>
+<td><a asp-action="Edit" asp-route-id="@a.Id" class="btn btn-sm btn-outline-secondary">Edit</a></td></tr>}
+</tbody></table></div>
+<partial name="_Pagination" model="Model" />

@@ -1,0 +1,65 @@
+@{
+    ViewData["Title"] = "Track Application";
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index">Admissions</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Track Application</li>
+            </ol>
+        </nav>
+        <h1>Track Your Application</h1>
+        <p class="lead mb-0 opacity-75">Enter your application details to check your admission status</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="card card-ismt">
+                    <div class="card-body p-4 p-md-5">
+                        <div class="text-center mb-4">
+                            <i class="bi bi-search fs-1 text-warning"></i>
+                            <p class="text-muted mt-2">Use the application number from your confirmation email along with the email address you used when applying.</p>
+                        </div>
+
+                        <form asp-action="Track" method="post">
+                            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                            <div class="mb-3">
+                                <label for="applicationNumber" class="form-label">Application Number</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-hash"></i></span>
+                                    <input type="text" class="form-control" id="applicationNumber" name="applicationNumber" placeholder="e.g., APP-2026-00001" required />
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="email" class="form-label">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                                    <input type="email" class="form-control" id="email" name="email" placeholder="your.email@example.com" required />
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-navy w-100 btn-lg">
+                                <i class="bi bi-search me-2"></i>Check Status
+                            </button>
+                        </form>
+
+                        <hr class="my-4" />
+
+                        <div class="text-center">
+                            <p class="text-muted small mb-2">Haven't applied yet?</p>
+                            <a asp-action="Apply" class="btn btn-gold">Start New Application</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

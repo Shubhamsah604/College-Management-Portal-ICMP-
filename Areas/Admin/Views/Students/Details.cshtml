@@ -1,0 +1,12 @@
+@model Student
+@{ ViewData["Title"] = "Student Details"; }
+<h4 class="fw-bold mb-4">@Model.User.FullName</h4>
+<div class="row g-4">
+    <div class="col-lg-4"><div class="card shadow-sm p-4"><h6>Profile</h6><p><strong>ID:</strong> @Model.StudentId</p><p><strong>Email:</strong> @Model.User.Email</p><p><strong>Department:</strong> @(Model.Department?.Name ?? "—")</p><p><strong>Program:</strong> @(Model.Program ?? "—")</p>
+    <a asp-action="Profile" asp-route-id="@Model.Id" class="btn btn-outline-primary btn-sm">Full Profile</a>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">Edit</a></div></div>
+    <div class="col-lg-8"><div class="card shadow-sm"><div class="card-header fw-semibold">Enrollments</div>
+    <table class="table mb-0"><thead><tr><th>Course</th><th>Semester</th><th>Grade</th></tr></thead><tbody>
+    @foreach(var e in Model.Enrollments){<tr><td>@e.Course.Code — @e.Course.Title</td><td>@e.Semester.Name</td><td>@(e.FinalGrade ?? "—")</td></tr>}
+    </tbody></table></div></div>
+</div>

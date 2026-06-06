@@ -1,0 +1,19 @@
+@model PagedResult<Faculty>
+@{ ViewData["Title"] = "Faculty"; var departments = ViewBag.Departments as IEnumerable<SelectListItem>; }
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-bold mb-0">Faculty Management</h4>
+    <a asp-action="Create" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Add Faculty</a>
+</div>
+<div class="card shadow-sm mb-4"><div class="card-body">
+<form method="get" class="row g-3">
+    <div class="col-md-4"><input type="text" name="search" value="@Model.SearchTerm" class="form-control" placeholder="Search faculty..." /></div>
+    <div class="col-md-3"><select name="departmentId" class="form-select" asp-items="departments"><option value="">All Departments</option></select></div>
+    <div class="col-md-2"><button type="submit" class="btn btn-outline-primary w-100">Filter</button></div>
+</form></div></div>
+<div class="card shadow-sm"><table class="table table-hover mb-0"><thead><tr><th>Employee ID</th><th>Name</th><th>Email</th><th>Department</th><th>Designation</th><th></th></tr></thead><tbody>
+@foreach (var f in Model.Items) {
+<tr><td>@f.EmployeeId</td><td>@f.User.FullName</td><td>@f.User.Email</td><td>@f.Department.Name</td><td>@(f.Designation ?? "—")</td>
+<td><a asp-action="Details" asp-route-id="@f.Id" class="btn btn-sm btn-outline-primary">View</a>
+<a asp-action="Edit" asp-route-id="@f.Id" class="btn btn-sm btn-outline-secondary">Edit</a></td></tr>
+}</tbody></table></div>
+<partial name="_Pagination" model="Model" />

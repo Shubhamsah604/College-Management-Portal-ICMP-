@@ -1,0 +1,10 @@
+@model Announcement
+@{ ViewData["Title"] = "Edit Announcement"; }
+<h4 class="fw-bold mb-4">Edit Announcement</h4>
+<div class="card shadow-sm p-4"><form asp-action="Edit" method="post">
+<input type="hidden" asp-for="Id" /><input type="hidden" asp-for="CreatedAt" /><input type="hidden" asp-for="CreatedByUserId" />
+<partial name="_Form" model="Model" />
+<button type="submit" class="btn btn-primary mt-3">Save</button>
+<a asp-action="Index" class="btn btn-outline-secondary mt-3 ms-2">Cancel</a>
+</form></div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

@@ -1,0 +1,14 @@
+@model LearningMaterialFormViewModel
+@{ ViewData["Title"] = "Upload Material"; }
+<div class="card shadow-sm p-4"><h4 class="mb-4">Upload Learning Material</h4>
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+<div class="row g-3">
+<div class="col-md-6"><label asp-for="CourseId">Course</label><select asp-for="CourseId" class="form-select" asp-items="@(new SelectList(Model.Courses,"Id","Title"))"></select></div>
+<div class="col-md-6"><label asp-for="FacultyId">Faculty</label><select asp-for="FacultyId" class="form-select" asp-items="@(new SelectList(Model.FacultyMembers.Select(f => new { f.Id, Name = f.User.FullName }), "Id", "Name"))"></select></div>
+<div class="col-12"><label asp-for="Title"></label><input asp-for="Title" class="form-control" /></div>
+<div class="col-12"><label asp-for="Description"></label><textarea asp-for="Description" class="form-control" rows="2"></textarea></div>
+<div class="col-md-4"><label asp-for="MaterialType"></label><select asp-for="MaterialType" class="form-select"><option>Document</option><option>Video</option><option>Link</option><option>Slides</option></select></div>
+<div class="col-md-4"><label asp-for="File">File</label><input asp-for="File" class="form-control" type="file" /></div>
+<div class="col-md-4"><label asp-for="ExternalUrl">External URL</label><input asp-for="ExternalUrl" class="form-control" /></div>
+<div class="col-md-4"><div class="form-check mt-4"><input asp-for="IsPublished" class="form-check-input" /><label asp-for="IsPublished"></label></div></div>
+</div><button type="submit" class="btn btn-primary mt-4">Upload</button></form></div>

@@ -1,0 +1,56 @@
+@model StudentDashboardViewModel
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<div class="mb-4"><h4 class="fw-bold">Welcome, @Model.StudentName</h4><p class="text-muted">Student ID: @Model.StudentId</p></div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-3"><div class="stat-card"><div class="stat-value">@Model.EnrolledCourses</div><div class="stat-label">Enrolled Courses</div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-value text-success">@Model.AttendancePercentage%</div><div class="stat-label">Attendance</div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-value text-warning">@Model.PendingAssignments</div><div class="stat-label">Pending Assignments</div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-value">@Model.RecentGrades.Count</div><div class="stat-label">Recent Grades</div></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-white fw-semibold">Upcoming Deadlines</div>
+            <div class="list-group list-group-flush">
+                @foreach (var a in Model.UpcomingDeadlines)
+                {
+                    <a asp-controller="Assignments" asp-action="Details" asp-route-id="@a.Id" class="list-group-item list-group-item-action">
+                        <strong>@a.Title</strong><br/><small class="text-danger">Due: @a.DueDate.ToLocalTime().ToString("MMM dd, yyyy")</small>
+                    </a>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-white fw-semibold">Recent Grades</div>
+            <div class="list-group list-group-flush">
+                @foreach (var g in Model.RecentGrades)
+                {
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span>@g.Course.Title</span>
+                        <span class="badge bg-primary">@g.Score @(g.LetterGrade != null ? $"({g.LetterGrade})" : "")</span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-white fw-semibold">Announcements</div>
+            <div class="list-group list-group-flush">
+                @foreach (var a in Model.Announcements)
+                {
+                    <a asp-controller="Announcements" asp-action="Details" asp-route-id="@a.Id" class="list-group-item list-group-item-action">
+                        <strong>@a.Title</strong><br/><small class="text-muted">@a.CreatedAt.ToLocalTime().ToString("g")</small>
+                    </a>
+                }
+            </div>
+        </div>
+    </div>
+</div>

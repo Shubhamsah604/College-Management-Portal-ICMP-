@@ -1,0 +1,10 @@
+@model Assignment
+@{ ViewData["Title"] = Model.Title; }
+<div class="card shadow-sm p-4">
+<h4>@Model.Title</h4>
+<p class="text-muted">@Model.Course.Code — Due @Model.DueDate.ToLocalTime().ToString("g")</p>
+<p>@Model.Description</p>
+<p><strong>Max Points:</strong> @Model.MaxPoints · <strong>Submissions:</strong> @Model.Submissions.Count</p>
+<a asp-action="Submissions" asp-route-id="@Model.Id" class="btn btn-primary">View Submissions</a>
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary ms-2">Edit</a>
+</div>

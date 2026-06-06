@@ -1,0 +1,11 @@
+@model ContactMessageRespondViewModel
+@{ ViewData["Title"] = "Respond to Message"; }
+<h4 class="fw-bold mb-4">Respond to: @Model.Message?.Subject</h4>
+<div class="card shadow-sm p-4 mb-3"><p class="text-muted">@Model.Message?.Message</p></div>
+<div class="card shadow-sm p-4"><form asp-action="Respond" method="post">
+<input type="hidden" asp-for="Id" />
+<div class="mb-3"><label asp-for="AdminResponse" class="form-label">Your Response</label><textarea asp-for="AdminResponse" class="form-control" rows="5"></textarea><span asp-validation-for="AdminResponse" class="text-danger"></span></div>
+<button type="submit" class="btn btn-primary">Send Response</button>
+<a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-outline-secondary ms-2">Cancel</a>
+</form></div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

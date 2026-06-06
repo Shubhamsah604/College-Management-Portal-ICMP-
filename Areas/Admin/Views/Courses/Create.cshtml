@@ -1,0 +1,12 @@
+@model Course
+@{ ViewData["Title"] = "Create Course"; var depts = ViewBag.Departments as IEnumerable<SelectListItem>; var faculty = ViewBag.Faculty as IEnumerable<SelectListItem>; var semesters = ViewBag.Semesters as IEnumerable<SelectListItem>; }
+<div class="card shadow-sm p-4"><h4 class="mb-4">Create Course</h4><form asp-action="Create" method="post">
+<div class="row g-3">
+<div class="col-md-3"><label asp-for="Code"></label><input asp-for="Code" class="form-control" /></div>
+<div class="col-md-9"><label asp-for="Title"></label><input asp-for="Title" class="form-control" /></div>
+<div class="col-12"><label asp-for="Description"></label><textarea asp-for="Description" class="form-control" rows="2"></textarea></div>
+<div class="col-md-3"><label asp-for="Credits"></label><input asp-for="Credits" class="form-control" type="number" /></div>
+<div class="col-md-3"><label asp-for="DepartmentId">Department</label><select asp-for="DepartmentId" class="form-select" asp-items="depts"></select></div>
+<div class="col-md-3"><label asp-for="FacultyId">Faculty</label><select asp-for="FacultyId" class="form-select" asp-items="faculty"><option value="">Unassigned</option></select></div>
+<div class="col-md-3"><label asp-for="SemesterId">Semester</label><select asp-for="SemesterId" class="form-select" asp-items="semesters"></select></div>
+</div><button type="submit" class="btn btn-primary mt-4">Create</button></form></div>

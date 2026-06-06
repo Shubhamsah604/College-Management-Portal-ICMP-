@@ -1,0 +1,9 @@
+@model Student
+@{ ViewData["Title"] = "Delete Student"; }
+<h4 class="fw-bold mb-4 text-danger">Delete Student</h4>
+<div class="alert alert-warning">Are you sure you want to delete <strong>@Model.User.FullName</strong> (@Model.StudentId)?</div>
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancel</a>
+</form>

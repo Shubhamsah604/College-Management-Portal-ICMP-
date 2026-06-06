@@ -1,0 +1,57 @@
+@model IEnumerable<Department>
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Departments</li>
+            </ol>
+        </nav>
+        <h1>Academic Departments</h1>
+        <p class="lead mb-0 opacity-75">Explore our diverse faculties and areas of study</p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        @if (Model.Any())
+        {
+            <div class="row g-4">
+                @foreach (var dept in Model)
+                {
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card card-ismt">
+                            <div class="card-body">
+                                <span class="badge bg-secondary mb-2">@dept.Code</span>
+                                <h5 class="card-title">@dept.Name</h5>
+                                <p class="card-text text-muted">@(dept.Description?.Length > 150 ? dept.Description[..150] + "…" : dept.Description ?? "Learn more about this department.")</p>
+                                <div class="d-flex gap-3 text-muted small mb-3">
+                                    <span><i class="bi bi-book me-1"></i>@dept.Courses.Count courses</span>
+                                    <span><i class="bi bi-people me-1"></i>@dept.FacultyMembers.Count faculty</span>
+                                </div>
+                                @if (!string.IsNullOrEmpty(dept.HeadOfDepartment))
+                                {
+                                    <p class="small text-muted mb-3"><i class="bi bi-person-badge me-1"></i>HOD: @dept.HeadOfDepartment</p>
+                                }
+                                <a asp-action="Details" asp-route-id="@dept.Id" class="btn btn-sm btn-navy">
+                                    View Department <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center text-muted py-5">
+                <i class="bi bi-building fs-1 d-block mb-3"></i>
+                <p>Department information will be available soon.</p>
+            </div>
+        }
+    </div>
+</section>

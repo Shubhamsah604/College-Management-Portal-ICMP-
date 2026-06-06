@@ -1,0 +1,10 @@
+@model Announcement
+<div class="mb-3"><label asp-for="Title" class="form-label"></label><input asp-for="Title" class="form-control" /><span asp-validation-for="Title" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="Content" class="form-label"></label><textarea asp-for="Content" class="form-control" rows="5"></textarea><span asp-validation-for="Content" class="text-danger"></span></div>
+<div class="row g-3">
+<div class="col-md-4"><label asp-for="Audience" class="form-label"></label><select asp-for="Audience" class="form-select" asp-items="Html.GetEnumSelectList<AnnouncementAudience>()"></select></div>
+<div class="col-md-4"><label asp-for="ExpiresAt" class="form-label"></label><input asp-for="ExpiresAt" class="form-control" type="datetime-local" /></div>
+<div class="col-md-4 d-flex align-items-end gap-3">
+<div class="form-check"><input asp-for="IsPublished" class="form-check-input" /><label asp-for="IsPublished" class="form-check-label"></label></div>
+<div class="form-check"><input asp-for="IsPinned" class="form-check-input" /><label asp-for="IsPinned" class="form-check-label"></label></div>
+</div></div>

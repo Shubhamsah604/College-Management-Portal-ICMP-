@@ -1,0 +1,10 @@
+@model MarkAttendanceViewModel
+@{ ViewData["Title"] = "Mark Attendance"; }
+<h4 class="fw-bold mb-4">@Model.CourseName — @Model.Date.ToString("d")</h4>
+<form asp-action="Mark" method="post"><input type="hidden" asp-for="CourseId" /><input type="hidden" asp-for="Date" />
+<table class="table"><thead><tr><th>Student</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+@for(int i=0;i<Model.Entries.Count;i++){<tr>
+<td>@Model.Entries[i].StudentName<input type="hidden" name="Entries[@i].StudentId" value="@Model.Entries[i].StudentId" /><input type="hidden" name="Entries[@i].StudentName" value="@Model.Entries[i].StudentName" /></td>
+<td><select name="Entries[@i].Status" class="form-select" asp-for="Entries[i].Status" asp-items="Html.GetEnumSelectList<AttendanceStatus>()"></select></td>
+<td><input name="Entries[@i].Notes" class="form-control" value="@Model.Entries[i].Notes" /></td></tr>}
+</tbody></table><button type="submit" class="btn btn-primary">Save Attendance</button></form>

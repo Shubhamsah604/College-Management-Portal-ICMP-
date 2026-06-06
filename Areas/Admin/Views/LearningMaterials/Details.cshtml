@@ -1,0 +1,10 @@
+@model LearningMaterial
+@{ ViewData["Title"] = Model.Title; }
+<div class="card shadow-sm p-4">
+<h4>@Model.Title</h4>
+<p><strong>Course:</strong> @Model.Course.Code — @Model.Course.Title</p>
+<p><strong>Faculty:</strong> @Model.Faculty.User.FullName</p>
+<p><strong>Type:</strong> @Model.MaterialType</p>
+@if(!string.IsNullOrEmpty(Model.FilePath)){<a href="/@Model.FilePath" target="_blank" class="btn btn-primary">Download File</a>}
+@if(!string.IsNullOrEmpty(Model.ExternalUrl)){<a href="@Model.ExternalUrl" target="_blank" class="btn btn-outline-primary ms-2">Open Link</a>}
+</div>

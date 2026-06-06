@@ -1,0 +1,11 @@
+@model PagedResult<LearningMaterial>
+@{ ViewData["Title"] = "Learning Materials"; }
+<div class="d-flex justify-content-between mb-4"><h4 class="fw-bold mb-0">Learning Materials</h4><a asp-action="Create" class="btn btn-primary">Upload Material</a></div>
+<div class="card shadow-sm"><table class="table table-hover mb-0"><thead><tr><th>Title</th><th>Course</th><th>Faculty</th><th>Type</th><th>Uploaded</th><th></th></tr></thead><tbody>
+@foreach(var m in Model.Items){<tr>
+<td>@m.Title</td><td>@m.Course.Code</td><td>@m.Faculty.User.FullName</td><td>@m.MaterialType</td>
+<td class="small">@m.UploadedAt.ToLocalTime().ToString("g")</td>
+<td><a asp-action="Details" asp-route-id="@m.Id" class="btn btn-sm btn-outline-primary">View</a>
+<a asp-action="Edit" asp-route-id="@m.Id" class="btn btn-sm btn-outline-secondary">Edit</a></td></tr>}
+</tbody></table></div>
+<partial name="_Pagination" model="Model" />

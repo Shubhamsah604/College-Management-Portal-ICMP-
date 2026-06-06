@@ -1,0 +1,11 @@
+@model Grade
+@{ ViewData["Title"] = "Grade Details"; }
+<div class="card shadow-sm p-4">
+<h4>@Model.Course.Title</h4>
+<p><strong>Type:</strong> @Model.GradeType</p>
+<p><strong>Score:</strong> @Model.Score</p>
+<p><strong>Letter Grade:</strong> @(Model.LetterGrade ?? "—")</p>
+<p><strong>Comments:</strong> @(Model.Comments ?? "—")</p>
+<p class="text-muted small">Entered @Model.EnteredAt.ToLocalTime().ToString("f")</p>
+<a asp-action="Index" class="btn btn-outline-secondary">Back</a>
+</div>

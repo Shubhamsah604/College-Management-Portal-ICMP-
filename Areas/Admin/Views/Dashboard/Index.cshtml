@@ -1,0 +1,49 @@
+@model AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Administrator Dashboard";
+}
+
+<div class="row g-4 mb-4">
+    <div class="col-md-3"><div class="stat-card"><div class="stat-icon bg-primary-subtle text-primary"><i class="bi bi-person-badge"></i></div><div><div class="stat-value">@Model.TotalStudents</div><div class="stat-label">Students</div></div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-icon bg-success-subtle text-success"><i class="bi bi-person-workspace"></i></div><div><div class="stat-value">@Model.TotalFaculty</div><div class="stat-label">Faculty</div></div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-icon bg-info-subtle text-info"><i class="bi bi-journal-bookmark"></i></div><div><div class="stat-value">@Model.TotalCourses</div><div class="stat-label">Courses</div></div></div></div>
+    <div class="col-md-3"><div class="stat-card"><div class="stat-icon bg-warning-subtle text-warning"><i class="bi bi-file-earmark-person"></i></div><div><div class="stat-value">@Model.PendingAdmissions</div><div class="stat-label">Pending Admissions</div></div></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white d-flex justify-content-between"><span class="fw-semibold">Recent Admissions</span><a asp-action="Index" asp-controller="Admissions" class="btn btn-sm btn-outline-primary">View All</a></div>
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead><tr><th>Application #</th><th>Name</th><th>Status</th><th></th></tr></thead>
+                    <tbody>
+                    @foreach (var a in Model.RecentAdmissions)
+                    {
+                        <tr>
+                            <td>@a.ApplicationNumber</td>
+                            <td>@a.FullName</td>
+                            <td><span class="badge bg-secondary">@a.Status</span></td>
+                            <td><a asp-controller="Admissions" asp-action="Details" asp-route-id="@a.Id" class="btn btn-sm btn-link">Review</a></td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white d-flex justify-content-between"><span class="fw-semibold">Contact Messages (@Model.NewContactMessages new)</span><a asp-controller="ContactMessages" asp-action="Index" class="btn btn-sm btn-outline-primary">View All</a></div>
+            <div class="list-group list-group-flush">
+                @foreach (var m in Model.RecentMessages)
+                {
+                    <a asp-controller="ContactMessages" asp-action="Details" asp-route-id="@m.Id" class="list-group-item list-group-item-action">
+                        <div class="d-flex justify-content-between"><strong>@m.Subject</strong><span class="badge bg-@(m.Status == ContactMessageStatus.New ? "danger" : "secondary")">@m.Status</span></div>
+                        <small class="text-muted">@m.Name — @m.SubmittedAt.ToLocalTime().ToString("g")</small>
+                    </a>
+                }
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,92 @@
+@model Course
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index">Courses</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@Model.Code</li>
+            </ol>
+        </nav>
+        <h1>@Model.Title</h1>
+        <p class="mb-0 opacity-75">
+            <span class="badge bg-warning text-dark me-2">@Model.Code</span>
+            @Model.Department?.Name
+        </p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <h2 class="section-title">Course Description</h2>
+                <p>@(Model.Description ?? "Course description is being updated.")</p>
+
+                <div class="row g-3 mt-4">
+                    <div class="col-sm-6">
+                        <div class="card card-ismt">
+                            <div class="card-body text-center">
+                                <i class="bi bi-award fs-3 text-warning"></i>
+                                <h4 class="mt-2 mb-0">@Model.Credits</h4>
+                                <small class="text-muted">Credit Hours</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="card card-ismt">
+                            <div class="card-body text-center">
+                                <i class="bi bi-people fs-3 text-warning"></i>
+                                <h4 class="mt-2 mb-0">@Model.MaxEnrollment</h4>
+                                <small class="text-muted">Max Enrollment</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card card-ismt sticky-top" style="top: 1rem;">
+                    <div class="card-header">Course Details</div>
+                    <div class="card-body">
+                        <dl class="row mb-0">
+                            <dt class="col-5 text-muted">Department</dt>
+                            <dd class="col-7">
+                                <a asp-controller="Departments" asp-action="Details" asp-route-id="@Model.DepartmentId">@Model.Department?.Name</a>
+                            </dd>
+
+                            @if (Model.Semester != null)
+                            {
+                                <dt class="col-5 text-muted">Semester</dt>
+                                <dd class="col-7">@Model.Semester.Name</dd>
+                            }
+
+                            @if (!string.IsNullOrEmpty(Model.Schedule))
+                            {
+                                <dt class="col-5 text-muted">Schedule</dt>
+                                <dd class="col-7">@Model.Schedule</dd>
+                            }
+
+                            @if (!string.IsNullOrEmpty(Model.Room))
+                            {
+                                <dt class="col-5 text-muted">Room</dt>
+                                <dd class="col-7">@Model.Room</dd>
+                            }
+
+                            @if (Model.AssignedFaculty != null)
+                            {
+                                <dt class="col-5 text-muted">Instructor</dt>
+                                <dd class="col-7">@Model.AssignedFaculty.User?.FullName</dd>
+                            }
+                        </dl>
+                        <hr />
+                        <a asp-controller="Admissions" asp-action="Apply" class="btn btn-gold w-100">Apply for Admission</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

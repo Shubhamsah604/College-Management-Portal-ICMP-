@@ -1,0 +1,10 @@
+@model List<Attendance>
+@{ ViewData["Title"] = "Course Attendance"; }
+<h4 class="fw-bold mb-4">Attendance Records</h4>
+<table class="table"><thead><tr><th>Date</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+@foreach(var a in Model){<tr>
+<td>@a.Date.ToString("d")</td>
+<td><span class="badge bg-@(a.Status==AttendanceStatus.Present?"success":a.Status==AttendanceStatus.Late?"warning":"danger")">@a.Status</span></td>
+<td>@(a.Notes ?? "—")</td></tr>}
+</tbody></table>
+<a asp-action="Index" class="btn btn-outline-secondary">Back</a>

@@ -1,0 +1,7 @@
+@model List<LearningMaterial>
+@{ ViewData["Title"] = "Course Materials"; }
+<h4 class="fw-bold mb-4">Course Materials</h4>
+<div class="list-group">@foreach(var m in Model){
+<a asp-action="Download" asp-route-id="@m.Id" class="list-group-item list-group-item-action">
+<strong>@m.Title</strong> — @m.MaterialType<br/><small class="text-muted">@m.UploadedAt.ToLocalTime().ToString("d")</small></a>}</div>
+<a asp-action="Index" class="btn btn-outline-secondary mt-3">All Materials</a>

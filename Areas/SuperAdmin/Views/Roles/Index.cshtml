@@ -1,0 +1,15 @@
+@model List<RoleWithCountViewModel>
+@{ ViewData["Title"] = "Role Management"; }
+<h4 class="fw-bold mb-4">Role Management</h4>
+<div class="row g-4">
+@foreach (var r in Model)
+{
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center p-4">
+            <h3 class="text-primary">@r.UserCount</h3>
+            <p class="mb-3">@r.RoleName</p>
+            <a asp-action="Details" asp-route-roleName="@r.RoleName" class="btn btn-outline-primary btn-sm">View Users</a>
+        </div>
+    </div>
+}
+</div>

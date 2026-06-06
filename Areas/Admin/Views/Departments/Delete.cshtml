@@ -1,0 +1,4 @@
+@model Department
+@{ ViewData["Title"] = "Delete Department"; }
+<h4 class="text-danger mb-4">Delete @Model.Name?</h4>
+<form asp-action="DeleteConfirmed" method="post"><input type="hidden" asp-for="Id" /><button class="btn btn-danger">Delete</button><a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancel</a></form>

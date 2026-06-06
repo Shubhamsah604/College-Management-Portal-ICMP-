@@ -1,0 +1,12 @@
+@model AdmissionReviewViewModel
+@{ ViewData["Title"] = "Review Admission"; }
+<h4 class="fw-bold mb-4">Review Application</h4>
+<div class="card shadow-sm p-4" style="max-width:600px">
+<form asp-action="Review" method="post">
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3"><label asp-for="Status" class="form-label"></label><select asp-for="Status" class="form-select" asp-items="Html.GetEnumSelectList<AdmissionStatus>()"></select></div>
+    <div class="mb-3"><label asp-for="ReviewNotes" class="form-label"></label><textarea asp-for="ReviewNotes" class="form-control" rows="4"></textarea></div>
+    <button type="submit" class="btn btn-primary">Submit Review</button>
+    <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-outline-secondary ms-2">Cancel</a>
+</form>
+</div>

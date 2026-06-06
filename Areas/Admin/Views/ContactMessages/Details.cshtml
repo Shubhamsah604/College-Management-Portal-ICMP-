@@ -1,0 +1,10 @@
+@model ContactMessage
+@{ ViewData["Title"] = Model.Subject; }
+<div class="card shadow-sm p-4">
+<div class="d-flex justify-content-between mb-3"><h4>@Model.Subject</h4><span class="badge bg-secondary">@Model.Status</span></div>
+<p><strong>From:</strong> @Model.Name (@Model.Email) · @Model.SubmittedAt.ToLocalTime().ToString("f")</p>
+<hr/><p>@Model.Message</p>
+@if(!string.IsNullOrEmpty(Model.AdminResponse)){<div class="alert alert-success mt-3"><strong>Response:</strong><br/>@Model.AdminResponse</div>}
+<a asp-action="Respond" asp-route-id="@Model.Id" class="btn btn-primary">Respond</a>
+<a asp-action="Index" class="btn btn-outline-secondary ms-2">Back</a>
+</div>

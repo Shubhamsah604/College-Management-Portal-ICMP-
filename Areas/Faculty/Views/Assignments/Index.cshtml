@@ -1,0 +1,6 @@
+@model List<Assignment>
+@{ ViewData["Title"] = "Assignments"; }
+<div class="d-flex justify-content-between mb-4"><h4 class="fw-bold mb-0">Assignments</h4><a asp-action="Create" class="btn btn-primary">Create Assignment</a></div>
+<div class="card shadow-sm"><table class="table mb-0"><thead><tr><th>Title</th><th>Course</th><th>Due Date</th><th>Submissions</th><th></th></tr></thead><tbody>
+@foreach(var a in Model){<tr><td>@a.Title</td><td>@a.Course.Code</td><td>@a.DueDate.ToLocalTime().ToString("g")</td><td>@a.Submissions.Count</td>
+<td><a asp-action="Submissions" asp-route-id="@a.Id" class="btn btn-sm btn-outline-primary">Submissions</a></td></tr>}</tbody></table></div>

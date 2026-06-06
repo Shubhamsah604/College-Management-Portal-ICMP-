@@ -1,0 +1,69 @@
+@model NewsEvent
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb breadcrumb-ismt">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index">News & Events</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@Model.Title</li>
+            </ol>
+        </nav>
+        <div class="d-flex flex-wrap gap-2 mb-2">
+            <span class="badge @(Model.Type == "Event" ? "bg-info" : "bg-secondary")">@Model.Type</span>
+            @if (Model.IsFeatured)
+            {
+                <span class="badge badge-gold">Featured</span>
+            }
+        </div>
+        <h1>@Model.Title</h1>
+        <p class="mb-0 opacity-75">
+            @if (Model.Type == "Event" && Model.EventDate.HasValue)
+            {
+                <i class="bi bi-calendar me-1"></i>@Model.EventDate.Value.ToString("dddd, MMMM dd, yyyy")
+                @if (!string.IsNullOrEmpty(Model.Location))
+                {
+                    <span class="ms-3"><i class="bi bi-geo-alt me-1"></i>@Model.Location</span>
+                }
+            }
+            else
+            {
+                <i class="bi bi-clock me-1"></i><text>Published @Model.CreatedAt.ToString("MMMM dd, yyyy")</text>
+            }
+        </p>
+    </div>
+</div>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <img src="@Model.ImageUrl" class="img-fluid rounded mb-4 w-100" alt="@Model.Title" style="max-height: 400px; object-fit: cover;" />
+                }
+
+                <div class="content-body">
+                    @Html.Raw(Model.Content.Replace("\n", "<br />"))
+                </div>
+
+                <hr class="my-5" />
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left me-2"></i>Back to News
+                    </a>
+                    @if (Model.Type == "Event")
+                    {
+                        <a asp-controller="Contact" asp-action="Index" class="btn btn-navy">
+                            <i class="bi bi-envelope me-2"></i>Inquire About This Event
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

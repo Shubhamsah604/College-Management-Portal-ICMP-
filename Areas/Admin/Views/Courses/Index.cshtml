@@ -1,0 +1,7 @@
+@model PagedResult<Course>
+@{ ViewData["Title"] = "Courses"; }
+<div class="d-flex justify-content-between mb-4"><h4 class="fw-bold mb-0">Course Management</h4><a asp-action="Create" class="btn btn-primary">Add Course</a></div>
+<div class="card shadow-sm"><table class="table table-hover mb-0"><thead><tr><th>Code</th><th>Title</th><th>Department</th><th>Credits</th><th>Faculty</th><th></th></tr></thead><tbody>
+@foreach(var c in Model.Items){<tr><td>@c.Code</td><td>@c.Title</td><td>@c.Department.Name</td><td>@c.Credits</td><td>@(c.AssignedFaculty?.User.FullName ?? "Unassigned")</td>
+<td><a asp-action="Edit" asp-route-id="@c.Id" class="btn btn-sm btn-outline-secondary">Edit</a></td></tr>}
+</tbody></table></div><partial name="_Pagination" model="Model" />

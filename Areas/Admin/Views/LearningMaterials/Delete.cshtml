@@ -1,0 +1,5 @@
+@model LearningMaterial
+@{ ViewData["Title"] = "Delete Material"; }
+<p>Delete <strong>@Model.Title</strong>?</p>
+<form asp-action="Delete" method="post"><input type="hidden" asp-for="Id" />
+<button class="btn btn-danger">Delete</button></form>

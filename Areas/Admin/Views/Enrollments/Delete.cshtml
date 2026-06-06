@@ -1,0 +1,5 @@
+@model Enrollment
+@{ ViewData["Title"] = "Remove Enrollment"; }
+<p>Remove enrollment for <strong>@Model.Student.User.FullName</strong> from <strong>@Model.Course.Code — @Model.Course.Title</strong>?</p>
+<form asp-action="Delete" method="post"><input type="hidden" asp-for="Id" />
+<button class="btn btn-danger">Remove</button><a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancel</a></form>

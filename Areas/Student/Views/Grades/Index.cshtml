@@ -1,0 +1,6 @@
+@model List<Grade>
+@{ ViewData["Title"] = "My Grades"; }
+<h4 class="fw-bold mb-4">Academic Grades</h4>
+<table class="table table-hover"><thead><tr><th>Course</th><th>Type</th><th>Score</th><th>Grade</th><th>Date</th></tr></thead><tbody>
+@foreach(var g in Model){<tr><td>@g.Course.Title</td><td>@g.GradeType</td><td>@g.Score</td><td>@(g.LetterGrade??"—")</td><td>@g.EnteredAt.ToLocalTime().ToString("d")</td></tr>}
+</tbody></table>

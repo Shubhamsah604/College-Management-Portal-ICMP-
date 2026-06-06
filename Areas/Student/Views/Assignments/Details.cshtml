@@ -1,0 +1,10 @@
+@model StudentAssignmentSubmissionViewModel
+@{ ViewData["Title"] = Model.Assignment.Title; }
+<h4 class="fw-bold mb-4">@Model.Assignment.Title</h4>
+<div class="card shadow-sm p-4 mb-4"><p>@Model.Assignment.Description</p><p><strong>Due:</strong> @Model.Assignment.DueDate.ToLocalTime().ToString("g")</p>
+@if(Model.ExistingSubmission!=null){<div class="alert alert-success">Submitted on @Model.ExistingSubmission.SubmittedAt.ToLocalTime().ToString("g") — Score: @(Model.ExistingSubmission.Score?.ToString() ?? "Pending")</div>}
+</div>
+@if(Model.ExistingSubmission==null){<div class="card shadow-sm p-4"><form asp-action="Submit" method="post" enctype="multipart/form-data">
+<input type="hidden" asp-for="AssignmentId" /><div class="mb-3"><label asp-for="SubmissionText"></label><textarea asp-for="SubmissionText" class="form-control" rows="4"></textarea></div>
+<div class="mb-3"><label asp-for="File">Upload File</label><input asp-for="File" class="form-control" type="file" /></div>
+<button type="submit" class="btn btn-primary">Submit Assignment</button></form></div>}
