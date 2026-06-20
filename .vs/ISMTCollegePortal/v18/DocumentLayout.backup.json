@@ -1,0 +1,809 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\college portal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\faculty\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\faculty\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\faculty\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\faculty\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\faculty\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\faculty\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\shared\\_layoutpublic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\shared\\_layoutpublic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\shared\\_layoutdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\shared\\_layoutdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\viewmodels\\adminviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\viewmodels\\adminviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\viewmodels\\areaviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\viewmodels\\areaviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\superadmin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\superadmin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\superadmin\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\superadmin\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\superadmin\\views\\roles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\superadmin\\views\\roles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\superadmin\\views\\roles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\superadmin\\views\\roles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\views\\faculty\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\views\\faculty\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\views\\faculty\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\views\\faculty\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\views\\faculty\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\views\\faculty\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\views\\faculty\\_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\views\\faculty\\_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\viewmodels\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\viewmodels\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\viewmodels\\dashboardviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\viewmodels\\dashboardviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\services\\admissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\services\\admissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\enums\\contactmessagestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\enums\\contactmessagestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\enums\\attendancestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\enums\\attendancestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\enums\\announcementaudience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\enums\\announcementaudience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\enums\\admissionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\enums\\admissionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\entities\\learningmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\entities\\learningmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\entities\\newsevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\entities\\newsevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\entities\\testimonial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\entities\\testimonial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\entities\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\entities\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\models\\constants\\rolenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\models\\constants\\rolenames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\ismtcollegeportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\ismtcollegeportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|c:\\users\\administrator\\desktop\\college portal\\ismtcollegeportal\\data\\migrations\\20260605155625_initialcreates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ISMTCollegePortal\\ISMTCollegePortal.csproj|solutionrelative:ismtcollegeportal\\data\\migrations\\20260605155625_initialcreates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaterialsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Controllers\\MaterialsController.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Faculty\\Controllers\\MaterialsController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Controllers\\MaterialsController.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Faculty\\Controllers\\MaterialsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:11:31.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Faculty\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Faculty\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:11:23.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AreaViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\AreaViewModels.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\ViewModels\\AreaViewModels.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\AreaViewModels.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\ViewModels\\AreaViewModels.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:25.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\AdminViewModels.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\ViewModels\\AdminViewModels.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\AdminViewModels.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\ViewModels\\AdminViewModels.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:23.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T09:50:31.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LayoutDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LayoutDashboard.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Shared\\_LayoutDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LayoutDashboard.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Shared\\_LayoutDashboard.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAADEAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T09:48:06.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Faculty\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Faculty\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Faculty\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:04:43.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:08:17.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LayoutPublic.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LayoutPublic.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Shared\\_LayoutPublic.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LayoutPublic.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Shared\\_LayoutPublic.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T09:49:34.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T09:50:03.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Reports\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Reports\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Reports\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:08:12.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:08:05.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Details.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Details.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\SuperAdmin\\Views\\Roles\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:07:56.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:07:35.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Profile.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Profile.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:05:57.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:05:51.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Details.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Details.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:05:46.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Create.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Create.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:05:43.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Form.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\_Form.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\_Form.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\_Form.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Views\\Faculty\\_Form.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T07:05:39.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Pagination.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Shared\\_Pagination.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Shared\\_Pagination.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T04:37:01.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\appsettings.json",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\appsettings.json",
+              "RelativeToolTip": "ISMTCollegePortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T15:18:11.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ISMTCollegePortal\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T16:01:27.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T04:36:55.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T04:36:57.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ISMTCollegePortal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T09:46:19.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\PagedResult.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\ViewModels\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\PagedResult.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\ViewModels\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:33.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ActivityLogService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Services\\ActivityLogService.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Services\\ActivityLogService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Services\\ActivityLogService.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Services\\ActivityLogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:13.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdmissionService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Services\\AdmissionService.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Services\\AdmissionService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Services\\AdmissionService.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Services\\AdmissionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:04.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Program.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Program.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:23:49.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DashboardViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\DashboardViewModels.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\ViewModels\\DashboardViewModels.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ViewModels\\DashboardViewModels.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\ViewModels\\DashboardViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:13:26.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:48.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Repositories\\Repository.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:38.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ContactMessageStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\ContactMessageStatus.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Enums\\ContactMessageStatus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\ContactMessageStatus.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Enums\\ContactMessageStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:23.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AttendanceStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AttendanceStatus.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Enums\\AttendanceStatus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AttendanceStatus.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Enums\\AttendanceStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:19.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AnnouncementAudience.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AnnouncementAudience.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Enums\\AnnouncementAudience.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AnnouncementAudience.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Enums\\AnnouncementAudience.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:14.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AdmissionStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AdmissionStatus.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Enums\\AdmissionStatus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Enums\\AdmissionStatus.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Enums\\AdmissionStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:11.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LearningMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\LearningMaterial.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Entities\\LearningMaterial.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\LearningMaterial.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Entities\\LearningMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:04.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NewsEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\NewsEvent.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Entities\\NewsEvent.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\NewsEvent.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Entities\\NewsEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Student.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:01.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Testimonial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Testimonial.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Entities\\Testimonial.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Testimonial.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Entities\\Testimonial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:12:00.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Announcement.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Announcement.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Entities\\Announcement.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Entities\\Announcement.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Entities\\Announcement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:11:52.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RoleNames.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Constants\\RoleNames.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Models\\Constants\\RoleNames.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Models\\Constants\\RoleNames.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Models\\Constants\\RoleNames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:11:42.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:11:22.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:10:57.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FacultyController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Controllers\\FacultyController.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Controllers\\FacultyController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Controllers\\FacultyController.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Controllers\\FacultyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:09:35.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:09:27.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ISMTCollegePortal\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-05T16:09:10.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260605155625_InitialCreates.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\Migrations\\20260605155625_InitialCreates.cs",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\Data\\Migrations\\20260605155625_InitialCreates.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\Data\\Migrations\\20260605155625_InitialCreates.cs",
+              "RelativeToolTip": "ISMTCollegePortal\\Data\\Migrations\\20260605155625_InitialCreates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:56:25.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ISMTCollegePortal.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ISMTCollegePortal.csproj",
+              "RelativeDocumentMoniker": "ISMTCollegePortal\\ISMTCollegePortal.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\college portal\\ISMTCollegePortal\\ISMTCollegePortal.csproj",
+              "RelativeToolTip": "ISMTCollegePortal\\ISMTCollegePortal.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-05T15:26:23.456Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
