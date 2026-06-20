@@ -290,3 +290,4 @@ C:\Users\Administrator\Desktop\college portal\ISMTCollegePortal\obj\Debug\net10.
 C:\Users\Administrator\Desktop\college portal\ISMTCollegePortal\obj\Debug\net10.0\ISMTCollegePortal.pdb
 C:\Users\Administrator\Desktop\college portal\ISMTCollegePortal\obj\Debug\net10.0\ISMTCollegePortal.genruntimeconfig.cache
 C:\Users\Administrator\Desktop\college portal\ISMTCollegePortal\obj\Debug\net10.0\ref\ISMTCollegePortal.dll
+C:\Users\Administrator\Desktop\college portal\ISMTCollegePortal\obj\Debug\net10.0\ISMTCollegePortal.sourcelink.json

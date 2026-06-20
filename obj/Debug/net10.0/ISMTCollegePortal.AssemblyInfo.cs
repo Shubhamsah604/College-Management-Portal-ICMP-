@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ISMTCollegePortal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+baf08b18e4cf3876785946b8524db4359ae8f560")]
 [assembly: System.Reflection.AssemblyProductAttribute("ISMTCollegePortal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ISMTCollegePortal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
